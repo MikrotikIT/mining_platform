@@ -1,7 +1,7 @@
 {% extends "dashboard_base.html" %}
 {% load static %}
-content
-{% block sheri %}
+
+{% block content %}
 
 <div class="container p-4">
     {% comment %} <div class="alert alert-warning" role="alert">
@@ -156,7 +156,7 @@ function copyCode() {
 {% comment %} 
 <canvas id="earningsChart"></canvas>
 
-<script src=contents://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script>
 const ctx = document.getElementById('earningsChart').getContext('2d');
 const labels = [{% for record in monthly_records %}'{{ record.date }}',{% endfor %}];
@@ -311,4 +311,4 @@ setInterval(runToast, 20000);
 }
 </style>
 
-{% endblock sheri %}
+{% endblock content %}
