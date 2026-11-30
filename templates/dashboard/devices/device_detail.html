@@ -1,6 +1,6 @@
 {% extends "dashboard_base.html" %}
 
-{% block sheri %}
+{% block content %}
 
 <div class="container p-3 mt-5 pt-5">
     <div class="card mb-4 fixed-top m-3">
@@ -46,7 +46,7 @@
 
 </div>
 
-
+content
 <script>
 function fetchDeviceData() {
   fetch(`/dashboard/devices/detail/{{ my_device.id }}/`)

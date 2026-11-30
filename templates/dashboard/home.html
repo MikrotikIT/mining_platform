@@ -1,6 +1,6 @@
 {% extends "dashboard_base.html" %}
 {% load static %}
-
+content
 {% block sheri %}
 
 <div class="container p-4">
@@ -156,7 +156,7 @@ function copyCode() {
 {% comment %} 
 <canvas id="earningsChart"></canvas>
 
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src=contents://cdn.jsdelivr.net/npm/chart.js"></script>
 <script>
 const ctx = document.getElementById('earningsChart').getContext('2d');
 const labels = [{% for record in monthly_records %}'{{ record.date }}',{% endfor %}];
