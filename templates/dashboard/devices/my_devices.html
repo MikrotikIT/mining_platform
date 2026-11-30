@@ -1,6 +1,6 @@
 {% extends "dashboard_base.html" %}
 {% load i18n %}
-{% block sheri %}
+{% block content %}
 <div class="bg-primary p-3">
     <a href="{% url 'devices' %}" class="btn btn-light">Buy devices</a>
 </div>
@@ -113,4 +113,4 @@ function fetchDeviceUpdatesSequential() {
 setInterval(fetchDeviceUpdatesSequential, 5000);
 </script>
 
-{% endblock sheri %}
+{% endblock content %}
